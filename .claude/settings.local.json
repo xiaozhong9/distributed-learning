@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git init:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\n初始化 Spring Cloud 分布式架构学习项目\n\n- 创建完整的学习目录结构\n- 创建阶段一基础学习文档（微服务概念、Spring Boot 3.x、Docker）\n- 创建微服务示例项目框架\n- 配置 Docker Compose 基础设施\n- 配置 Maven 多模块项目结构\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git config:*)"
+    ]
+  }
+}
